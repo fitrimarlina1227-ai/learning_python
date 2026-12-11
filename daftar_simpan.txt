@@ -1,0 +1,2 @@
+Berikut daftar nama barang {nama_barang}
+Berikut daftar nama barang kasur
