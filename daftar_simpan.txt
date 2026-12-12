@@ -1,2 +1,3 @@
 Berikut daftar nama barang {nama_barang}
 Berikut daftar nama barang kasur
+Berikut daftar nama barang baju
