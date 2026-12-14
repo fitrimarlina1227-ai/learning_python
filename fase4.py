@@ -1,12 +1,16 @@
-#membuat daftar_simpan.txt
+def simpan_barang(nama):
+    with open("daftar_simpan.txt","a",encoding="utf-8") as file:
+        file.write(f"Berikut daftar nama barang {nama}\n")
+def baca_barang():
+    try:
+        with open("daftar_simpan.txt","r",encoding="utf-8") as file:
+            isi = file.read()
+        if isi.strip():
+            print(f"--- Isi File ---\n{isi}")
+        else:
+            print("File masih kosong")
+    except FileNotFoundError:
+        print("File belum tersedia")
 nama_barang = input("Masukkan nama barang: ")
-
-with open("daftar_simpan.txt", "a", encoding="utf-8") as file:
-    file.write(f"Berikut daftar nama barang {nama_barang}\n")
-with open("daftar_simpan.txt", "r", encoding="utf-7") as file:
-    isi = file.read()
-
-if isi.strip():
-    print(f"---Isi File ---\n{isi}")
-else:
-    print("File masih kosong")
+simpan_barang(nama_barang)
+baca_barang()
