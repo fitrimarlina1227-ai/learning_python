@@ -18,7 +18,7 @@ while True:
         lebar = float(input("Masukkan lebarnya: "))
     except ValueError:
         print("\nInput tidak valid, harap masukkan angka saja.\n")
-        continue
+        
     
     luas = hitung_luas(panjang, lebar)
 
@@ -26,10 +26,3 @@ while True:
     print(f"Jadi luasnya adalah {luas}")
 
     cek_kategori(panjang, lebar, luas)
-
-    kata = input("Apakah kamu mau melanjutkan berhitung? (ya/tidak)")
-    if kata.lower() == "tidak":
-        print("Terima kasih, berikut adalah riwayat luas yang sudah kamu hitung!")
-        for hasil in riwayat_luas:
-            print(f"- {hasil}")
-        break
